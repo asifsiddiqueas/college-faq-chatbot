@@ -102,46 +102,10 @@
       ]
     },
     {
-      "tag": "internship_and_fieldwork",
-      "patterns": ["Is internship compulsory?", "What is IAPC?", "Credits for NSS or projects", "Community outreach credits"],
-      "responses": [
-        "Internship is not compulsory, except the summer one if you want a Certificate or Diploma. In semesters 3 to 6 you can take IAPC (Internship, Apprenticeship, Project, Community Outreach) for 2 credits. NSS, Enactus, internships and projects can count."
-      ]
-    },
-    {
-      "tag": "promotion_and_passing_criteria",
-      "patterns": ["Passing marks", "Promotion rules", "How many papers to pass for next year?", "What if I fail a paper?", "Minimum marks to pass"],
-      "responses": [
-        "You need at least 40% to pass a paper. To move to the next year, you must pass at least 50% of the papers of the previous semesters."
-      ]
-    },
-    {
-      "tag": "fee_structure",
-      "patterns": ["Fees", "College fees", "What are the fees?", "Annual fees", "Fee structure", "How much is B.Com fee?", "How much is admission fee?"],
-      "responses": [
-        "Fees for years 1 to 3 are around Rs 15,000 to Rs 22,000 per year (science is a bit more because of labs). The 4th year is around Rs 28,000 to Rs 35,000."
-      ]
-    },
-    {
       "tag": "fourth_year_fees_reason",
       "patterns": ["Why is 4th year fee high?", "Why 31000 for 4th year?", "4th year fee breakdown", "Why is 4th year costly?"],
       "responses": [
         "The 4th year fee (around Rs 31,000) covers university development fund, lab and software costs, e-journals and research database access, and dissertation guidance and evaluation."
-      ]
-    },
-    {
-      "tag": "payment_modes_and_portal",
-      "patterns": ["How to pay fees?", "Online fee payment", "Fee payment portal", "Can I pay fees in installments?", "Download fee receipt"],
-      "responses": [
-        "Pay online on the college payment portal or the DU Samarth/CSAS portal using UPI, net banking or card. Log in with your roll number or enrollment ID. You can download the receipt right after paying."
-      ]
-    },
-    {
-      "tag": "courses_offered",
-      "patterns": ["Courses", "What courses are available?", "Which courses does the college offer?", "Is B.Sc available?", "Is B.Com available?", "B.A. Hons subjects"],
-      "responses": [
-        "We offer B.A. (Hons) in Economics, English, Hindi, History and Political Science, B.A. Programme, B.Com and B.Com (Hons), B.Sc. (Hons) Mathematics, and B.Sc. Physical Science with Chemistry, Computer Science or Electronics.",
-        "All courses are 3 year degree or 4 year Honours under NEP."
       ]
     },
     {
@@ -159,20 +123,6 @@
       ]
     },
     {
-      "tag": "admission_process",
-      "patterns": ["Admission", "How to take admission?", "Admission process", "How do I apply?", "CUET admission", "CSAS portal", "Cutoff"],
-      "responses": [
-        "Admission is only through CUET-UG scores on DU's CSAS portal (ugadmission.uod.ac.in). Register there, fill your preferences with our college and course, and wait for the seat allocation rounds."
-      ]
-    },
-    {
-      "tag": "scholarships_and_financial_aid",
-      "patterns": ["Scholarship", "Is there any scholarship?", "Fee waiver", "Financial help", "Student Aid Fund"],
-      "responses": [
-        "Yes. The college has a Fee Concession Committee and Student Aid Fund for students who need help. You can also apply for DU's Financial Support Scheme and government scholarships (SC/ST/OBC). Ask at the admin office."
-      ]
-    },
-    {
       "tag": "exam_schedule_and_pattern",
       "patterns": ["When are exams?", "Exam date sheet", "Semester exam dates", "Exam schedule"],
       "responses": [
@@ -187,34 +137,6 @@
       ]
     },
     {
-      "tag": "library_facilities",
-      "patterns": ["Library", "Library timings", "Is there a library?", "How many books can I issue?", "Library e-resources"],
-      "responses": [
-        "The library is computerized and air-conditioned, with online e-resources (INFLIBNET N-LIST and DU E-Library). Timings: 8:30 AM to 5:00 PM on working days. Use your ID card to issue books."
-      ]
-    },
-    {
-      "tag": "campus_facilities_and_environment",
-      "patterns": ["Campus facilities", "Is Wi-Fi available?", "Computer lab", "Is the campus green?", "Smart classrooms"],
-      "responses": [
-        "The campus has Wi-Fi, computer labs, a media lab, science labs and smart classrooms. It is also eco-friendly with solar panels, rainwater harvesting and a sewage treatment plant."
-      ]
-    },
-    {
-      "tag": "canteen_and_food",
-      "patterns": ["Canteen", "How is the canteen?", "Food in college", "Is there a Nescafe?", "Canteen prices"],
-      "responses": [
-        "The canteen has cheap and hygienic food, snacks and drinks. There is also a Nescafe kiosk on campus."
-      ]
-    },
-    {
-      "tag": "sports_and_fitness",
-      "patterns": ["Sports", "Sports facilities", "Is there a gym?", "Cricket ground", "Sports teams"],
-      "responses": [
-        "We have a cricket pitch, hockey ground, volleyball and badminton courts, a table tennis room and a gym. Teams play in cricket, hockey, volleyball, athletics, chess and archery in DU tournaments."
-      ]
-    },
-    {
       "tag": "hostel_and_accommodation",
       "patterns": ["Hostel", "Is there a hostel?", "Where can outstation students stay?", "PG near college", "Accommodation"],
       "responses": [
@@ -222,31 +144,829 @@
       ]
     },
     {
-      "tag": "placement_cell_and_internships",
-      "patterns": ["Placements", "Placement cell", "Which companies come for placement?", "Average package", "Internship opportunities"],
-      "responses": [
-        "The Training and Placement Cell runs placement drives, resume workshops and internship fairs. Companies like ICICI Bank, Wipro, Concentrix, Deloitte, KPMG and Genpact visit. Average package is around Rs 3.5 to 6 LPA."
-      ]
-    },
-    {
-      "tag": "societies_and_activities",
-      "patterns": ["Societies", "Clubs in college", "Is there NCC or NSS?", "Cultural societies", "Enactus", "Rotaract"],
-      "responses": [
-        "We have NCC, NSS, Enactus, Rotaract, Entrepreneurship Cell, Theatre, Music and Dance, Fine Arts and Debating societies, plus an annual cultural fest."
-      ]
-    },
-    {
-      "tag": "location_and_nearest_metro",
-      "patterns": ["Where is the college?", "College location", "Nearest metro", "How to reach college?", "Welcome metro station"],
-      "responses": [
-        "The college is in East Delhi. The nearest metro is Welcome (Red and Pink Line), a short walk away. DTC buses also stop near the college gate."
-      ]
-    },
-    {
       "tag": "contact_helpdesk",
       "patterns": ["Contact", "How to contact the college?", "College phone number", "College email", "Helpdesk"],
       "responses": [
         "Visit the Administration Block near the main entrance (9 AM to 5 PM, Mon to Fri), Counter 1 to 4. For official queries you can also use the student support desk on the university portal."
+      ]
+    },
+    {
+      "tag": "college_history",
+      "patterns": ["College history", "When was the college established?", "Who founded the college?", "Foundation year", "Founder"],
+      "responses": [
+        "Shyam Lal College was established in 1964 by Padma Shri Shyam Lal Gupta to promote higher education in East Delhi."
+      ]
+    },
+    {
+      "tag": "arts_courses",
+      "patterns": ["Arts courses", "BA courses", "BA Honours courses", "Humanities courses", "Available arts courses"],
+      "responses": [
+        "Shyam Lal College offers B.A. Programme and B.A. Honours in English, Hindi, Economics, History and Political Science."
+      ]
+    },
+    {
+      "tag": "commerce_courses",
+      "patterns": ["Commerce courses", "BCom courses", "Is BCom available?", "BCom Honours", "Available commerce courses"],
+      "responses": [
+        "Shyam Lal College offers B.Com. Programme and B.Com. Honours."
+      ]
+    },
+    {
+      "tag": "science_courses",
+      "patterns": ["Science courses", "BSc courses", "BSc Honours", "Physical Science courses", "Available science courses"],
+      "responses": [
+        "Shyam Lal College offers B.Sc. Honours in Chemistry and Mathematics, and B.Sc. Physical Science with Chemistry, Computer Science and Electronics."
+      ]
+    },
+    {
+      "tag": "all_courses",
+      "patterns": ["Courses", "All courses", "Available courses", "Which courses are offered?", "List of courses"],
+      "responses": [
+        "Shyam Lal College offers B.A. Programme, B.A. Honours, B.Com. Programme, B.Com. Honours, B.Sc. Honours, B.Sc. Physical Science and M.A. Hindi."
+      ]
+    },
+    {
+      "tag": "ba_programme_combinations",
+      "patterns": ["BA Programme", "BA subjects", "BA combinations", "BA subject combinations", "BA Programme subjects"],
+      "responses": [
+        "B.A. Programme combinations are Commerce and Economics, Economics and Political Science, English and Economics, English and Political Science, Hindi and History, and History and Political Science."
+      ]
+    },
+    {
+      "tag": "pg_courses",
+      "patterns": ["PG courses", "Postgraduate courses", "Masters courses", "MA courses", "Is MA available?"],
+      "responses": [
+        "M.A. Hindi is the only postgraduate programme listed by Shyam Lal College. It has 19 seats allocated by the Department of Hindi, University of Delhi."
+      ]
+    },
+    {
+      "tag": "ba_programme_seats",
+      "patterns": ["BA seats", "BA Programme seats", "BA intake", "BA Programme intake", "How many seats in BA Programme?"],
+      "responses": [
+        "The published B.A. Programme intake is 193 seats: Commerce and Economics 24, Economics and Political Science 34, English and Economics 25, English and Political Science 25, Hindi and History 25, and History and Political Science 60."
+      ]
+    },
+    {
+      "tag": "ba_honours_seats",
+      "patterns": ["BA Honours seats", "English Honours seats", "Economics Honours seats", "Hindi Honours seats", "History Honours seats", "Political Science seats"],
+      "responses": [
+        "The published intake is 118 seats each for English and Economics Honours, and 58 seats each for Hindi, History and Political Science Honours."
+      ]
+    },
+    {
+      "tag": "bcom_seats",
+      "patterns": ["BCom seats", "Commerce seats", "BCom Programme seats", "BCom Honours seats", "Commerce intake"],
+      "responses": [
+        "The published intake is 253 seats for B.Com. Programme and 231 seats for B.Com. Honours."
+      ]
+    },
+    {
+      "tag": "bsc_honours_seats",
+      "patterns": ["BSc Honours seats", "Chemistry Honours seats", "Mathematics Honours seats", "Maths seats", "Science Honours intake"],
+      "responses": [
+        "The published intake is 32 seats for B.Sc. Chemistry Honours and 46 seats for B.Sc. Mathematics Honours."
+      ]
+    },
+    {
+      "tag": "physical_science_seats",
+      "patterns": ["Physical Science seats", "Computer Science seats", "Electronics seats", "Physical Science intake", "Physical Science Chemistry seats"],
+      "responses": [
+        "The published intake is 151 seats for Physical Science with Chemistry, 69 seats for Physical Science with Computer Science and 69 seats for Physical Science with Electronics."
+      ]
+    },
+    {
+      "tag": "seat_reservation",
+      "patterns": ["Reservation", "Reserved seats", "Category wise seats", "SC ST OBC seats", "EWS seats"],
+      "responses": [
+        "The college follows University of Delhi reservation rules. Category-wise seat details for UR, SC, ST, OBC and EWS are available at https://www.slc.du.ac.in/academics/courses-seats."
+      ]
+    },
+    {
+      "tag": "ug_admission",
+      "patterns": ["Admission", "UG admission", "How to get admission?", "Admission process", "CUET admission"],
+      "responses": [
+        "Regular undergraduate admissions are based on CUET-UG and the University of Delhi CSAS admission process. Students must meet the eligibility requirements of their chosen course."
+      ]
+    },
+    {
+      "tag": "pg_admission",
+      "patterns": ["PG admission", "MA admission", "MA Hindi admission", "CUET PG", "Masters admission"],
+      "responses": [
+        "Students seeking admission to M.A. Hindi must follow the CUET-PG and University of Delhi postgraduate admission process."
+      ]
+    },
+    {
+      "tag": "csas_registration",
+      "patterns": ["CSAS", "CSAS registration", "Admission portal", "Seat allocation", "How to register?"],
+      "responses": [
+        "CSAS stands for Common Seat Allocation System. Registration links, admission schedules and guidelines are available at https://www.slc.du.ac.in/admission/CUCET_2026_27."
+      ]
+    },
+    {
+      "tag": "admission_eligibility",
+      "patterns": ["Eligibility", "Admission eligibility", "Required subjects", "Admission qualification", "CUET subjects"],
+      "responses": [
+        "Admission eligibility and required CUET subjects depend on the selected course. Students should check the current University of Delhi Bulletin of Information."
+      ]
+    },
+    {
+      "tag": "admission_documents",
+      "patterns": ["Admission documents", "Required documents", "Documents for admission", "Document verification", "Required certificates"],
+      "responses": [
+        "Students should prepare their Class 10 and Class 12 certificates, CUET details, identity documents and category certificates if applicable. Check the current admission bulletin for the complete list."
+      ]
+    },
+    {
+      "tag": "admission_cutoff",
+      "patterns": ["Cutoff", "CUET cutoff", "Admission marks", "Minimum CUET score", "Required marks"],
+      "responses": [
+        "Admission scores vary according to the course, category, seat availability and allocation round. Check official DU admission notices for current allocation scores."
+      ]
+    },
+    {
+      "tag": "merit_based_admission",
+      "patterns": ["Merit admission", "Merit list", "Merit based admission", "Admission without CUET", "Special admission"],
+      "responses": [
+        "For 2026-27, the college published special merit-based admission notices for Hindi Honours and Physical Science with Chemistry or Electronics. Check the official admission notices for eligibility and availability."
+      ]
+    },
+    {
+      "tag": "college_prospectus",
+      "patterns": ["Prospectus", "College brochure", "Admission brochure", "Download prospectus", "Latest prospectus"],
+      "responses": [
+        "The latest Shyam Lal College prospectus is available at https://www.slc.du.ac.in/admission/prospectus. It includes information about courses, admission, fees, facilities and college rules."
+      ]
+    },
+    {
+      "tag": "college_fee_structure",
+      "patterns": ["Fees", "Fee structure", "College fees", "Annual fees", "Course wise fees", "How much is the college fee?"],
+      "responses": [
+        "The official fee structure for 2025-26 was: B.A. Programme and Honours Rs. 28,500; B.Com. Programme and Honours Rs. 28,500; B.Sc. Honours Rs. 31,000; B.Sc. Physical Science Rs. 30,000; M.A. Hindi Rs. 28,469. Check the latest college prospectus for updated fees."
+      ]
+    },
+    {
+      "tag": "college_fee_structure",
+      "patterns": ["Fees", "Fee structure", "College fees", "Annual fees", "All course fees"],
+      "responses": [
+        "The approximate college fees are: B.A. Programme and Honours Rs. 28,500, B.Com. Programme and Honours Rs. 28,500, B.Sc. Honours Rs. 31,000, B.Sc. Physical Science Rs. 30,000 and M.A. Hindi Rs. 28,469. Fees may change every academic year. Check the latest college prospectus for exact fees."
+      ]
+    },
+    {
+      "tag": "ba_programme_fees",
+      "patterns": ["BA Programme fees", "BA Programme annual fees", "BA Programme course fee", "BA Programme admission fees"],
+      "responses": [
+        "The approximate fee for B.A. Programme is Rs. 28,500. Check the latest college prospectus for the exact fee."
+      ]
+    },
+    {
+      "tag": "english_honours_fees",
+      "patterns": ["English Honours fees", "BA English fees", "English course fee", "English Honours annual fees"],
+      "responses": [
+        "The approximate fee for B.A. English Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "hindi_honours_fees",
+      "patterns": ["Hindi Honours fees", "BA Hindi fees", "Hindi course fee", "Hindi Honours annual fees"],
+      "responses": [
+        "The approximate fee for B.A. Hindi Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "economics_honours_fees",
+      "patterns": ["Economics Honours fees", "BA Economics fees", "Economics course fee", "Economics Honours annual fees"],
+      "responses": [
+        "The approximate fee for B.A. Economics Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "history_honours_fees",
+      "patterns": ["History Honours fees", "BA History fees", "History course fee", "History Honours annual fees"],
+      "responses": [
+        "The approximate fee for B.A. History Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "political_science_honours_fees",
+      "patterns": ["Political Science fees", "Political Science Honours fees", "BA Political Science fees", "Political Science course fee"],
+      "responses": [
+        "The approximate fee for B.A. Political Science Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "bcom_programme_fees",
+      "patterns": ["BCom Programme fees", "BCom fees", "BCom Programme annual fees", "BCom Programme course fee"],
+      "responses": [
+        "The approximate fee for B.Com. Programme is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "bcom_honours_fees",
+      "patterns": ["BCom Honours fees", "BCom Hons fees", "BCom Honours annual fees", "BCom Honours course fee"],
+      "responses": [
+        "The approximate fee for B.Com. Honours is Rs. 28,500. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "chemistry_honours_fees",
+      "patterns": ["Chemistry Honours fees", "BSc Chemistry fees", "Chemistry Honours course fee", "Chemistry Honours annual fees"],
+      "responses": [
+        "The approximate fee for B.Sc. Chemistry Honours is Rs. 31,000. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "mathematics_honours_fees",
+      "patterns": ["Mathematics Honours fees", "Maths Honours fees", "BSc Mathematics fees", "Mathematics course fee"],
+      "responses": [
+        "The approximate fee for B.Sc. Mathematics Honours is Rs. 31,000. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "physical_science_computer_science_fees",
+      "patterns": ["Physical Science with Computer Science fees", "BSc Physical Science CS fees", "Computer Science fees", "Physical Science CS course fee"],
+      "responses": [
+        "The approximate fee for B.Sc. Physical Science with Computer Science is Rs. 30,000. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "physical_science_chemistry_fees",
+      "patterns": ["Physical Science with Chemistry fees", "Physical Science Chemistry fees", "BSc Physical Science Chemistry fees", "Physical Science Chemistry course fee"],
+      "responses": [
+        "The approximate fee for B.Sc. Physical Science with Chemistry is Rs. 30,000. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "physical_science_electronics_fees",
+      "patterns": ["Physical Science with Electronics fees", "Electronics fees", "BSc Physical Science Electronics fees", "Electronics course fee"],
+      "responses": [
+        "The approximate fee for B.Sc. Physical Science with Electronics is Rs. 30,000. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "ma_hindi_fees",
+      "patterns": ["MA Hindi fees", "MA fees", "PG fees", "Masters fees", "MA Hindi course fee"],
+      "responses": [
+        "The approximate fee for M.A. Hindi is Rs. 28,469. Fees may change every academic year."
+      ]
+    },
+    {
+      "tag": "refundable_security",
+      "patterns": ["Security fee", "Security deposit", "Library security", "Lab security", "Refundable security"],
+      "responses": [
+        "The college fee structure includes refundable library security and laboratory security for applicable science courses. Check the latest fee schedule for the exact amount and refund rules."
+      ]
+    },
+    {
+      "tag": "fee_concession",
+      "patterns": ["Fee concession", "Fee waiver", "Financial help", "Fee reduction", "Financial assistance"],
+      "responses": [
+        "The college provides fee concession opportunities for eligible students who need financial assistance. Contact the college administration for application details and required documents."
+      ]
+    },
+    {
+      "tag": "fee_payment",
+      "patterns": ["Pay fees", "Online fee payment", "Fee payment link", "Fee portal", "How to pay fees?"],
+      "responses": [
+       "Students can pay their college fees through the Online Payment section of https://www.slc.du.ac.in. Keep the payment receipt for future reference."
+     ]
+    },
+    {
+      "tag": "fee_breakdown",
+      "patterns": ["Fee breakdown", "Fee components", "Tuition fees", "What is included in college fees?", "College fee details"],
+      "responses": [
+        "College fees include tuition fees, admission charges, library charges, student welfare charges, sports fees, development fees, university charges and laboratory fees where applicable."
+      ]
+    },
+    {
+      "tag": "latest_fee_structure",
+      "patterns": ["Latest fees", "Updated fees", "New fee structure", "Official fee structure", "Download fee structure"],
+      "responses": [
+        "The latest fee structure is available in the Admission section of the official college website at https://www.slc.du.ac.in. Students should check the current fee notification before making payment."
+      ]
+    },
+    {
+      "tag": "exam_datesheet",
+      "patterns": ["Date sheet", "Exam date sheet", "Exam timetable", "Download date sheet", "DU date sheet"],
+      "responses": [
+        "The official examination date sheet is available at https://exam.du.ac.in. Students should check their course, semester and paper codes."
+      ]
+    },
+    {
+      "tag": "exam_form",
+      "patterns": ["Exam form", "Examination form", "Exam registration", "Exam form deadline"],
+      "responses": [
+        "Log in to the SLC Student Portal to check examination form details, registration instructions and submission deadlines."
+      ]
+    },
+    {
+      "tag": "exam_fees",
+      "patterns": ["Exam fees", "Examination fees", "Exam form fees", "Practical exam fees"],
+      "responses": [
+        "Check the SLC Student Portal for examination fee details and payment instructions."
+      ]
+    },
+    {
+      "tag": "exam_admit_card",
+      "patterns": ["Admit card", "Hall ticket", "Exam admit card", "Download admit card"],
+      "responses": [
+        "Log in to the SLC Student Portal to check admit card availability and download instructions."
+      ]
+    },
+    {
+      "tag": "practical_exams",
+      "patterns": ["Practical exams", "Practical dates", "Practical date sheet", "Viva", "Lab exams", "Practical exam schedule"],
+      "responses": [
+        "Practical examination dates, timings and viva schedules are displayed on the notice board outside the respective laboratory. Students can also contact their subject teacher for details."
+      ]
+    },
+    {
+      "tag": "exam_results",
+      "patterns": ["Result", "Semester result", "DU result", "Download marksheet", "Check result"],
+      "responses": [
+        "Check the SLC Student Portal for result updates and visit https://exam.du.ac.in for official university results."
+      ]   
+    },
+    {
+      "tag": "backlog_exam",
+      "patterns": ["Backlog", "Back paper", "ER paper", "Essential repeat", "Failed subject", "Repeat exam"],
+      "responses": [
+        "Odd semester back papers can be attempted in the next odd semester, and even semester back papers in the next even semester. Students must pay the additional examination fee for each back paper."
+      ]
+    },
+    {
+      "tag": "improvement_exam",
+      "patterns": ["Improvement exam", "Improve marks", "Grade improvement", "Improvement paper", "Improve grades"],
+      "responses": [
+        "Odd semester improvement exams are held in odd semesters, and even semester improvement exams are held in even semesters. Students must follow DU eligibility rules and pay the applicable examination fee."
+      ]
+    },
+    {
+      "tag": "passing_marks",
+      "patterns": ["Passing marks", "Minimum passing marks", "Passing criteria", "Passing percentage", "How many marks are needed to pass?"],
+      "responses": [
+        "The general minimum passing requirement is 40% marks, subject to the applicable DU theory, practical and assessment rules."
+      ]
+    },
+    {
+      "tag": "promotion_criteria",
+      "patterns": ["Promotion criteria", "Minimum credits", "28 credit rule", "Year back", "Promotion to next year"],
+      "responses": [
+        "Students under the 28-credit rule must earn at least 28 out of 44 credits across two semesters to get promoted to the next academic year. Different rules or exemptions may apply to certain batches."
+      ]
+    },
+    {
+      "tag": "revaluation",
+      "patterns": ["Revaluation", "Reevaluation", "Marks revaluation", "Revaluation form", "Apply for revaluation"],
+      "responses": [
+        "Students can apply for revaluation online at https://exam.du.ac.in/exam/revaluation. Select the required theory paper, submit the application and pay the applicable fee before the deadline. Marks may increase, decrease or remain unchanged."
+      ]
+    },
+    {
+      "tag": "rechecking",
+      "patterns": ["Rechecking", "Marks recounting", "Marks totaling", "Rechecking form", "Apply for rechecking"],
+      "responses": [
+        "Students can apply for rechecking online at https://exam.du.ac.in/exam/revaluation. Rechecking verifies marks calculation and ensures that all attempted answers have been checked."
+      ]
+    },
+    {
+      "tag": "result_correction",
+      "patterns": ["Wrong result", "Missing marks", "Incorrect marksheet", "Absent in result", "Result awaited", "Result correction"],
+      "responses": [
+        "For incorrect or missing marks, contact the college examination office or email result@exam1.du.ac.in with your examination roll number, subject details, marksheet and supporting documents."
+      ]
+    },
+    {
+      "tag": "grading_and_evaluation_cgpa",
+      "patterns": ["CGPA", "SGPA", "Grading system", "Grade points", "Difference between CGPA and SGPA"],
+      "responses": [
+        "SGPA stands for Semester Grade Point Average. CGPA stands for Cumulative Grade Point Average. Grade calculation and percentage conversion follow the applicable DU examination scheme."
+      ]
+    },
+    {
+      "tag": "internal_assessment",
+      "patterns": ["Internal assessment", "Internal marks", "IA marks", "CA marks", "Continuous assessment"],
+      "responses": [
+        "Internal and continuous assessment may include tests, assignments, presentations and other academic activities. The assessment pattern depends on the subject and applicable curriculum."
+      ]
+    },
+    {
+      "tag": "attendance_rules",
+      "patterns": ["Attendance", "Minimum attendance", "75 percent attendance", "Attendance shortage", "Required attendance"],
+      "responses": [
+        "Students are expected to maintain at least 75% attendance. Attendance shortages may affect examination eligibility according to applicable university and college rules."
+      ]
+    },
+    {
+      "tag": "degree_certificate",
+      "patterns": ["Degree certificate", "Original degree", "Graduation certificate", "Digital degree", "Download degree"],
+      "responses": [
+        "Students can collect their printed degree from the college after completing the required formalities. Eligible students can apply for a digital degree at https://exam.du.ac.in/exam/degree."
+      ]
+    },
+    {
+      "tag": "provisional_certificate",
+      "patterns": ["Provisional certificate", "Temporary degree", "Provisional degree", "Apply for provisional certificate"],
+      "responses": [
+        "A provisional certificate is temporary proof of course completion before the original degree is issued. Visit https://exam.du.ac.in and select Provisional Certificate under Services, or contact the college administration."
+      ]
+    },
+    {
+      "tag": "academic_transcript",
+      "patterns": ["Transcript", "Academic transcript", "Official transcript", "Transcript application", "How to get transcript?"],
+      "responses": [
+        "Students can apply for an official academic transcript at https://exam.du.ac.in/exam/transcript. Submit the required marksheets, supporting documents and applicable fee."
+      ]
+    },
+    {
+      "tag": "college_affiliation",
+      "patterns": ["College affiliation", "Which university?", "Is SLC under DU?", "Is SLC coed?", "Is SLC a government college?"],
+      "responses": [
+        "Shyam Lal College is a co-educational constituent college of the University of Delhi, established in 1964. It is accredited with an A++ grade by NAAC."
+      ]
+    },
+    {
+      "tag": "college_address",
+      "patterns": ["College address", "College location", "Where is the college?", "Postal address", "College pin code", "SLC address"],
+      "responses": [
+        "Shyam Lal College, University of Delhi, Grand Trunk Road (G.T. Road), Shahdara, East Delhi, Delhi - 110032, India."
+      ]
+    },
+    {
+      "tag": "nearest_metro_station",
+      "patterns": ["Nearest metro station", "Metro station near college", "Welcome Metro Station", "Metro distance", "How to reach college by metro?"],
+      "responses": [
+       "Welcome Metro Station is the nearest metro station to Shyam Lal College. It connects the Red Line and Pink Line. The college is approximately 640 metres away, an 8-minute walk from the station."
+      ]
+    },
+    {
+      "tag": "contact_helpdesk",
+      "patterns": ["Contact", "How to contact the college?", "College phone number", "College email", "Helpdesk", "Administration contact"],
+      "responses": [
+        "College phone: 011-35016514. College email: slcm@shyamlal.du.ac.in. Principal email: principal@shyamlal.du.ac.in. Administration extension: 204. Official website: https://www.slc.du.ac.in."
+      ]
+    },
+    {
+      "tag": "college_website",
+      "patterns": ["Website", "College website", "Official website", "SLC website", "College website link"],
+      "responses": [
+        "The official website of Shyam Lal College is https://www.slc.du.ac.in."
+      ]
+    },
+    {
+      "tag": "college_notices",
+      "patterns": ["Notices", "College notices", "Latest notices", "Announcements", "College updates"],
+      "responses": [
+        "Official college announcements and notices are available at https://www.slc.du.ac.in/announcements/general."
+      ]
+    },
+    {
+      "tag": "college_departments",
+      "patterns": ["Departments", "Academic departments", "Department list", "College departments", "Available departments"],
+      "responses": [
+        "The college has departments of Chemistry, Commerce, Computer Science, English, Economics, Hindi, History, Mathematics, Political Science, Physics, Physical Education and Botany."
+      ]
+    },
+    {
+       "tag": "course_syllabus",
+       "patterns": ["Syllabus", "Course syllabus", "Semester syllabus", "Subject syllabus", "Download syllabus"],
+       "responses": [
+        "Department-wise syllabus is available at https://www.slc.du.ac.in/academics/syllabus. Select your course to view the syllabus."
+      ]
+    },
+    {
+      "tag": "class_timetable",
+      "patterns": ["Timetable", "Class timetable", "Class schedule", "Lecture timings", "Class timings"],
+      "responses": [
+        "Students can check their class timetable, subject timings and classroom details at https://slc.collegett.in."
+      ]
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": ["Academic calendar", "Semester calendar", "Semester break", "Teaching schedule", "Academic dates"],
+      "responses": [
+        "Check https://www.slc.du.ac.in/academics/academic-calendar for semester dates, teaching schedules, examination periods and semester breaks."
+      ]
+    },
+    {
+      "tag": "college_holidays",
+      "patterns": ["Holidays", "Holiday list", "College holidays", "College vacation", "Holiday calendar"],
+      "responses": [
+        "The official holiday list is available under the Academics section of https://www.slc.du.ac.in. Check college notices for additional holidays."
+      ]
+    },
+    {
+      "tag": "foreign_language_courses",
+      "patterns": ["Foreign language", "Language courses", "French course", "German course", "Spanish course", "Japanese course", "Korean course", "Chinese course", "Italian course"],
+      "responses": [
+        "The college lists certificate courses in French, German, Spanish, Japanese, Chinese, Korean and Italian. Diploma and advanced diploma courses are also listed for all these languages except Italian. Visit https://www.slc.du.ac.in/academics/foreign-language-courses."
+      ]
+    },
+    {
+      "tag": "add_on_courses",
+      "patterns": ["Add on courses", "Certificate courses", "Extra courses", "Skill courses", "Python course", "AI course", "Digital marketing course"],
+      "responses": [
+        "The college lists certificate courses in Artificial Intelligence and Machine Learning, Python, Digital Marketing, Office Automation and VLSI. Check https://slc.du.ac.in/academics/add-on-courses for current availability and registration."
+      ]
+    },
+    {
+      "tag": "fourth_year_research_project",
+      "patterns": ["Fourth year project", "Research project", "Dissertation", "Semester 7 project", "Semester 8 project", "Research supervisor"],
+      "responses": [
+        "Fourth-year students undertaking a research project or dissertation should contact their department and assigned research supervisor for project guidelines, assessment and submission details."
+      ]
+    },
+    {
+      "tag": "library_facilities",
+      "patterns": ["Library", "College library", "Library facilities", "Library books", "Library timings"],
+      "responses": [
+        "The college library provides books, journals, digital resources and study facilities. Published timings are Monday to Friday, 8:30 AM to 5 PM, and Saturday, 8:30 AM to 1:30 PM. It is closed on Sundays and gazetted holidays."
+      ]
+    },
+    {
+      "tag": "library_book_issue",
+      "patterns": ["Issue books", "Borrow books", "Library book issue", "Return books", "Library card"],
+      "responses": [
+        "Students need a library membership card to borrow books. Book issue and return timings are Monday to Friday, 9 AM to 3:30 PM. Books must be returned before the due date."
+      ]
+    },
+    {
+      "tag": "library_opac",
+      "patterns": ["OPAC", "Library catalogue", "Search books", "Online library catalogue", "Find library books"],
+      "responses": [
+        "Students can search for library books using the OPAC service available under the Library section of the official college website."
+      ]
+    },
+    {
+      "tag": "library_e_resources",
+      "patterns": ["E resources", "Digital library", "Online journals", "E books", "N LIST", "Online study material"],
+      "responses": [
+        "The library provides access to electronic books, journals and academic resources through N-LIST and the Delhi University Library System."
+      ]
+    },
+    {
+      "tag": "knowledge_resource_centre",
+      "patterns": ["KRC", "Knowledge Resource Centre", "Digital resource centre", "KRC timings", "KRC facilities"],
+      "responses": [
+       "The Knowledge Resource Centre is inside the college library. It has 50 computer-equipped seats for accessing digital academic resources and operates from 9 AM to 5 PM on working days."
+      ]
+    },
+    {
+      "tag": "computer_labs",
+      "patterns": ["Computer lab", "Computer labs", "Computer laboratory", "Computer facilities", "Programming lab"],
+      "responses": [
+        "The college has four air-conditioned computer laboratories with hardware and software facilities for practical classes, programming and research."
+      ]
+    },
+    {
+      "tag": "science_labs",
+      "patterns": ["Science labs", "Physics lab", "Chemistry lab", "Botany lab", "Electronics lab", "Science laboratory"],
+      "responses": [
+        "The college provides laboratory facilities for Physics, Chemistry, Botany and Electronics practical classes."
+      ]
+    },
+    {
+      "tag": "campus_wifi",
+      "patterns": ["WiFi", "Internet", "Campus WiFi", "Internet facility", "College WiFi"],
+      "responses": [
+        "The college provides Wi-Fi and internet facilities for students and staff. Contact the college staff for network access details."
+      ]
+    },
+    {
+      "tag": "centenary_block",
+      "patterns": ["Centenary Block", "New building", "New block", "New classrooms", "College expansion"],
+      "responses": [
+        "The Centenary Block added 30 classrooms, two computer labs, two Innovation Plazas and a multipurpose hall to the college."
+      ]
+    },
+    {
+      "tag": "innovation_plaza",
+      "patterns": ["Innovation Plaza", "Innovation facilities", "Innovation space", "Innovation room"],
+      "responses": [
+        "The college has two Innovation Plazas with 70 seats each, projectors, internet access and facilities for workshops, presentations and group discussions."
+      ]
+    },
+    {
+      "tag": "canteen_and_food",
+      "patterns": ["Canteen", "Cafeteria", "College food", "Food facilities", "Is there a canteen?"],
+      "responses": [
+        "The college has an air-conditioned canteen where students and staff can buy food, snacks and refreshments."
+      ]
+    },
+    {
+      "tag": "bank_and_atm",
+      "patterns": ["Bank", "ATM", "College bank", "Banking facility", "Central Bank of India"],
+      "responses": [
+        "Central Bank of India has a branch inside the college campus. An ATM facility is located near the main college entrance."
+      ]
+    },
+    {
+      "tag": "green_campus",
+      "patterns": ["Green campus", "College garden", "Herbal garden", "Environment friendly campus", "Plant nursery"],
+      "responses": [
+        "The college has green lawns, a herbal garden and plant nurseries. It also supports tree plantation, paper recycling and electronic waste management."
+      ]
+    },
+    {
+      "tag": "sports_facilities",
+      "patterns": ["Sports", "Games", "Sports facilities", "Available sports", "College sports", "Gym"],
+      "responses": [
+        "The college provides sports facilities for hockey, volleyball, wrestling, baseball, kho-kho, kabaddi and netball. It also has a sports ground and an open gym."
+      ]
+    },
+    {
+      "tag": "sports_trials",
+      "patterns": ["Sports trials", "Sports selection", "Join sports team", "College team", "Sports registration"],
+      "responses": [
+       "Students can contact the Physical Education department to participate in sports trials and join college sports teams. Check the sports notice board for trial dates."
+      ]
+    },
+    {
+      "tag": "cultural_societies",
+      "patterns": ["Societies", "College societies", "Cultural societies", "College clubs", "Available societies"],
+      "responses": [
+        "College societies include Jharokha, Aakrosh, Enactus, Insignia, Cinephoria, Sheershasth, Quibble, Aarodhya, Swaraagam, Falcon Films, Qasida and the Fine Arts, Photography and Culture Society."
+      ]
+    },
+    {
+      "tag": "drama_society",
+      "patterns": ["Drama society", "Dramatics society", "Theatre society", "Jharokha", "Acting society"],
+      "responses": [
+        "Jharokha is the dramatics society of Shyam Lal College. It focuses on acting, stage plays and theatre performances."
+      ]
+    },
+    {
+      "tag": "street_play_society",
+      "patterns": ["Street play", "Street play society", "Aakrosh", "Street theatre", "Nukkad Natak"],
+      "responses": [
+        "Aakrosh is the street play society of Shyam Lal College. It promotes social awareness through street theatre and creative performances."
+      ]
+    },
+    {
+      "tag": "music_society",
+      "patterns": ["Music society", "Singing society", "Music club", "Swaraagam", "Insignia", "Music band"],
+      "responses": [
+        "Swaraagam is the music society of Shyam Lal College, and Insignia is the college music band. Students can participate in vocal and instrumental music activities."
+      ]  
+    },
+    {
+      "tag": "dance_society",
+      "patterns": ["Dance society", "Dance club", "Aarodhya", "College dance team", "Western dance", "Indian dance"],
+      "responses": [
+        "Aarodhya is the dance society of Shyam Lal College. The college lists both Indian and Western dance groups."
+      ]
+    },
+    {
+      "tag": "quiz_society",
+      "patterns": ["Quiz society", "Quiz club", "Quibble", "Quiz competition"],
+      "responses": [
+        "Quibble is the quiz society of Shyam Lal College. It provides opportunities to participate in quizzes and knowledge-based competitions."
+      ]
+    },
+    {
+      "tag": "debating_society",
+      "patterns": ["Debate society", "Debating society", "Debate club", "Sheershasth", "Debate competition"],
+      "responses": [
+        "Sheershasth is the debating society of Shyam Lal College. It helps students develop public speaking, critical thinking and debating skills."
+      ]
+    },
+    {
+      "tag": "poetry_society",
+      "patterns": ["Poetry society", "Poetry club", "Qasida", "Poetry competition", "Creative writing"],
+      "responses": [
+        "Qasida is the poetry society of Shyam Lal College. It promotes poetry, storytelling and creative expression."
+      ]
+    },
+    {
+      "tag": "film_club",
+      "patterns": ["Film club", "Film society", "Cinephoria", "Cinema club", "Falcon Films", "Film making"],
+      "responses": [
+        "Cinephoria is the college film appreciation club, while Falcon Films is the filmmaking society. Students can participate in film screenings and creative filmmaking activities."
+      ]
+    },
+    {
+      "tag": "placement_cell",
+      "patterns": ["Placement", "Placement cell", "Campus placement", "Job opportunities", "College recruitment"],
+      "responses": [
+        "The Training and Placement Cell provides campus recruitment, career counselling, workshops and employment assistance to registered students. Visit https://www.slc.du.ac.in/centre/TPC for details."
+      ]
+    },
+    {
+      "tag": "placement_packages",
+      "patterns": ["Highest package", "Average package", "Placement package", "Placement salary", "Placement statistics"],
+      "responses": [
+        "Placement packages depend on the company, job role and recruitment year. Check the latest placement reports and NIRF reports on the official college website for salary details."
+      ]
+    },
+    {
+      "tag": "internships",
+      "patterns": ["Internship", "Internships", "Internship opportunities", "Student internship", "How to get internship?"],
+      "responses": [
+        "Students can find internship opportunities through the Training and Placement Cell and Centre for Industry Interaction. Check placement notices for eligibility and registration details."
+      ]
+    },
+    {
+      "tag": "entrepreneurship_cell",
+      "patterns": ["E Cell", "Entrepreneurship Cell", "Startup", "Business ideas", "Entrepreneurship"],
+      "responses": [
+        "The Entrepreneurship Cell encourages students to develop business ideas, entrepreneurial skills and innovative projects through workshops and activities."
+      ]
+    },
+    {
+      "tag": "skill_development",
+      "patterns": ["Skill development", "Skill Development Centre", "Skill training", "Student training", "Skill workshops"],
+      "responses": [
+        "The Centre for Skill Development supports students in improving professional and practical skills through training programmes and workshops."
+      ]
+    },
+    {
+      "tag": "ncc",
+      "patterns": ["NCC", "National Cadet Corps", "NCC registration", "NCC activities", "NCC eligibility"],
+      "responses": [
+        "Shyam Lal College has a National Cadet Corps unit. Contact the college NCC coordinator for enrollment, eligibility and activity details."
+      ]
+    },
+    {
+      "tag": "nss",
+      "patterns": ["NSS", "National Service Scheme", "Join NSS", "Social service", "NSS registration"],
+      "responses": [
+        "The National Service Scheme unit organizes community service, awareness programmes, environmental activities and student volunteering."
+      ]
+    },
+    {
+      "tag": "women_development_centre",
+      "patterns": ["WDC", "Women Development Centre", "Women support", "Women development", "Women empowerment"],
+      "responses": [
+        "The Women Development Centre promotes gender equality, women's empowerment and awareness through educational programmes and workshops."
+      ]
+    },
+    {
+      "tag": "equal_opportunity_cell",
+      "patterns": ["EOC", "Equal Opportunity Cell", "Equal opportunity", "Inclusive education", "Discrimination"],
+      "responses": [
+        "The Equal Opportunity Cell promotes equal educational opportunities, inclusion and support for students facing discrimination or disadvantages."
+      ]
+    },
+    {
+      "tag": "eco_club",
+      "patterns": ["Eco Club", "Environment club", "Green club", "Environmental activities", "Tree plantation"],
+      "responses": [
+        "The Eco Club promotes environmental awareness, tree plantation, cleanliness and sustainable campus activities."
+      ]
+    },
+    {
+      "tag": "gandhi_study_circle",
+      "patterns": ["Gandhi Study Circle", "GSC", "Gandhi society", "Gandhi club"],
+      "responses": [
+        "The Gandhi Study Circle organizes educational activities related to Mahatma Gandhi, peace, non-violence and social responsibility."
+      ]
+    },
+    {
+      "tag": "ambedkar_study_circle",
+      "patterns": ["Ambedkar Study Circle", "ASC", "Ambedkar society", "Ambedkar club"],
+      "responses": [
+       "The Ambedkar Study Circle promotes awareness of Dr. B.R. Ambedkar's ideas, education, social justice and equality."
+      ]
+    },
+    {
+      "tag": "north_east_cell",
+      "patterns": ["North East Cell", "NE Cell", "North East students", "North East student support"],
+      "responses": [
+        "The North East Cell supports students from North East India and promotes cultural diversity, inclusion and student welfare."
+      ]
+    },
+    {
+      "tag": "grievance_redressal",
+      "patterns": ["Complaint", "Grievance", "Student complaint", "Grievance redressal", "How to report a problem?"],
+      "responses": [
+        "Students can report academic or administrative complaints to the college administration or Grievance Redressal Committee. The official college email is slcm@shyamlal.du.ac.in."
+      ]
+    },
+    {
+      "tag": "anti_ragging",
+      "patterns": ["Ragging", "Anti ragging", "Ragging complaint", "Report ragging", "Anti ragging committee", "Anti ragging undertaking"],
+      "responses": [
+        "Ragging is strictly prohibited. Report any incident to the college Anti-Ragging Committee or administration. Students should submit the required anti-ragging undertaking according to college notices."
+      ]
+    },
+    {
+      "tag": "student_union",
+      "patterns": ["Student union", "College union", "Student election", "College election", "Student representatives", "DUSU"],
+      "responses": [
+        "The college Students Union represents students and their concerns. Election schedules, candidate lists and results are available in the Student Zone and announcements section of the college website."
+      ]
+    },
+    {
+      "tag": "college_forms",
+      "patterns": ["College forms", "Application forms", "Download forms", "SLC forms", "Student forms"],
+      "responses": [
+        "Official college application forms are available at https://www.slc.du.ac.in/administration/slc-form. Select and download the required form."
+      ]
+    },
+    {
+      "tag": "college_migration",
+      "patterns": ["Migration", "College transfer", "Change college", "Migration process", "Transfer to another college"],
+      "responses": [
+        "College migration depends on University of Delhi rules, course eligibility, vacant seats and approval from the concerned colleges. Contact the college administration for the application procedure."
       ]
     }
   ]
