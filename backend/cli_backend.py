@@ -71,7 +71,7 @@ def find_department(message):
 
 def reply_to(message, awaiting_department):
 
-    # This returns... reply, whether we are now waiting for a department name...
+    # This will return a reply, whether we are now waiting for a department name...
     words = clean_text(message).split()
     asks_contact = bool(set(words) & CONTACT_WORDS)
 
