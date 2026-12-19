@@ -53,7 +53,7 @@ SYNONYMS = {
     "hostal": "hostel",
 }
 
-# This will give a fallback reply for the Courses which are not available in database, give a fallback reply instead of guessing...
+# This will give a fallback reply for the Courses which are not available in database, it will give a fallback reply instead of guessing...
 OTHER_PROGRAMMES = {
     "bca", "mca", "bba", "mba", "btech", "mtech", "llb", "llm", "mbbs",
     "bpharm", "bed", "bsw", "bfa", "bhm",
