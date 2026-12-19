@@ -4,8 +4,8 @@
       "tag": "greeting",
       "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening", "Anyone there?"],
       "responses": [
-        "Hello! Welcome to the college helpdesk. What do you want to know?",
-        "Hi! Ask me about courses, fees, timings, admission, credits or campus facilities."
+        "Hello... Welcome to the college helpdesk. What do you want to know?",
+        "Hi... Ask me about courses, fees, timings, admission, credits or campus facilities, etc."
       ]
     },
     {
@@ -602,7 +602,7 @@
       "tag": "contact_helpdesk",
       "patterns": ["Contact", "How to contact the college?", "College phone number", "College email", "Helpdesk", "Administration contact"],
       "responses": [
-        "College phone: 011-35016514. College email: slcm@shyamlal.du.ac.in. Principal email: principal@shyamlal.du.ac.in. Administration extension: 204. Official website: https://www.slc.du.ac.in."
+        "College phone: 01135016514. College email: slcm@shyamlal.du.ac.in. Principal email: principal@shyamlal.du.ac.in. Administration extension: 204. Official website: https://www.slc.du.ac.in."
       ]
     },
     {
