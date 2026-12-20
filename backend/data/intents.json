@@ -2,7 +2,7 @@
   "intents": [
     {
       "tag": "greeting",
-      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening", "Anyone there?"],
+      "patterns": ["Hi", "Hii", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening", "Anyone there?"],
       "responses": [
         "Hello... Welcome to the college helpdesk. What do you want to know?",
         "Hi... Ask me about courses, fees, timings, admission, credits or campus facilities, etc."
