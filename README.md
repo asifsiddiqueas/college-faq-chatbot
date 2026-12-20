@@ -6,7 +6,7 @@ If the bot is confident, it will give the answer. If it is not sure, it will say
 
 ---
 
-## 👥 Team
+## Team
 - Asif Siddique
 - Mayank Kumar
 - Vanshika Dixit
