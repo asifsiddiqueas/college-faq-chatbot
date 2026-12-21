@@ -24,7 +24,7 @@ IGNORED_WORDS = CONTACT_WORDS | {
     "please", "pls", "details", "info", "id", "no", "no." "show", "tell", "can", "get",
 }
 
-#  As the Developer have limited contact details  for now, we will update in future...
+#  As we have have limited contact details  for now, we will update in future...
 DEPARTMENTS = {
     tag[: -len(CONTACT_SUFFIX)].replace("_", " "): tag
     for tag in RESPONSES
